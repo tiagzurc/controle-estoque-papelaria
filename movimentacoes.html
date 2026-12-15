@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movimentação de Estoque</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Controle de Estoque</h1>
+    <p>Sistema simples para uma papelaria</p>
+  </header>
+
+  <menutpi2>
+    <nav class="menu">
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="categorias.html">Categorias</a>
+      <a href="fornecedores.html">Fornecedores</a>
+      <a href="clientes.html">Clientes</a>
+      <a href="movimentacoes.html">Movimentações</a>
+    </nav>
+  </menutpi2>
+
+  <main class="container">
+    <h2>Movimentação de Estoque</h2>
+    <tpi2>
+      <form class="formulario" data-tipo="movimentacao">
+      <label for="produto">Produto</label>    
+	  <input type="text" id="produto" name="produto" required>  
+		<br>	  
+	  <label for="tipo">Tipo de movimentação</label>  
+	  <select id="operacao" name="operacao" required>
+		<option value="">Selecione</option>
+		<option value="Entrada">Entrada</option>
+		<option value="Saída">Saída</option>
+	  </select>
+		<br>      
+	  <label for="quantidade">Quantidade</label>      
+	  <input type="number" id="quantidade" name="quantidade" min="1" step="1" required>
+		<br>      
+	  <label for="data">Data</label>     
+	  <input type="date" id="data" name="data" required>
+		<br>	  
+	  <label for="observacao">Observação</label>      
+	  <input type="text" id="observacao" name="observacao" required>
+        <button type="submit">Enviar</button>
+      </form>
+    </tpi2>
+    <p>
+		<a href="index.html">Voltar para a página inicial</a>
+	</p>
+    <div class="mensagem" aria-live="polite"></div>
+  </main>
+</body>
+</html>
